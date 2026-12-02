@@ -9,6 +9,12 @@
     "pasta": "v2-moldura-flutuante",
     "descricao": "Redesenho: menu flutuante, hero em moldura com animação, capas com profundidade",
     "data": "2026-12-02",
+    "atual": false
+  },
+  {
+    "pasta": "v3-acabamento",
+    "descricao": "Acabamento: fita escura, cartões suaves, faixas em moldura, textura e rodapé arredondado",
+    "data": "2026-12-02",
     "atual": true
   }
 ]
