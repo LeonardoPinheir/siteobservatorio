@@ -2,6 +2,13 @@
   {
     "pasta": "v1-original",
     "descricao": "Versão original do site (antes do redesign)",
-    "data": "2026-12-02"
+    "data": "2026-12-02",
+    "atual": false
+  },
+  {
+    "pasta": "v2-moldura-flutuante",
+    "descricao": "Redesenho: menu flutuante, hero em moldura com animação, capas com profundidade",
+    "data": "2026-12-02",
+    "atual": true
   }
 ]

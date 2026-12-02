@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatório Edições | Núcleo OPAJE/UFT</title>
+<meta name="description" content="Livros e coletâneas acadêmicas publicados em Palmas (TO). Conheça o catálogo e envie sua obra.">
+<meta name="theme-color" content="#082c47">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Observatório Edições | Núcleo OPAJE/UFT">
+<meta property="og:description" content="Livros e coletâneas acadêmicas publicados em Palmas (TO). Conheça o catálogo e envie sua obra.">
+<meta property="og:image" content="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
+<link rel="stylesheet" href="/versoes/v2-moldura-flutuante/css/site.css">
+<script src="/versoes/v2-moldura-flutuante/js/app.js"></script>
+</head>
+<body>
+<header id="topo"></header>
+<main id="conteudo">
+<section class="heroi">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">Núcleo OPAJE/UFT · Palmas, Tocantins</span>
+      <h1>Pesquisa que vira <em>livro</em>, feito com cuidado.</h1>
+      <p class="lead">O Observatório Edições, do núcleo OPAJE/UFT, publica livros e coletâneas de pesquisadoras e pesquisadores da UFT e de parceiros, com avaliação por pares, ficha catalográfica e citação pronta.</p>
+      <div class="acoes">
+        <a class="btn" href="/versoes/v2-moldura-flutuante/publicacoes">Ver publicações</a>
+        <a class="btn claro" href="/versoes/v2-moldura-flutuante/submissoes#enviar">Enviar meu capítulo</a>
+      </div>
+    </div>
+    <div class="leque" id="estante" aria-label="Alguns livros do catálogo"></div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <div class="cabeca">
+      <div><span class="rotulo">Catálogo</span><h2>Publicações em destaque</h2></div>
+      <a class="btn claro" href="/versoes/v2-moldura-flutuante/publicacoes">Ver todas as publicações</a>
+    </div>
+    <div class="grade" id="destaques"><p class="vazio">Carregando livros…</p></div>
+  </div>
+</section>
+
+<section class="secao faixa" id="chamadas-abertas" hidden>
+  <div class="wrap">
+    <div class="cabeca">
+      <div><span class="rotulo">Participe</span><h2>Chamadas abertas</h2></div>
+      <a class="btn claro" href="/versoes/v2-moldura-flutuante/chamadas">Ver todas as chamadas</a>
+    </div>
+    <div class="cartoes-chamadas" id="home-chamadas"></div>
+  </div>
+</section>
+
+<div class="fita" aria-hidden="true"><div class="fita-trilho" id="fita"></div></div>
+
+<section class="secao" id="linhas">
+  <div class="wrap">
+    <div class="intro-linhas"><div><span class="rotulo">O que publicamos</span><h2>Quatro jeitos de levar a pesquisa adiante</h2></div><p>Da obra de uma só autoria à coletânea de um grupo de pesquisa, cada livro segue o mesmo caminho: avaliação, revisão, diagramação e publicação.</p></div>
+    <div class="quatro">
+      <article class="linha"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10c5-2 11-2 16 2v26c-5-4-11-4-16-2zM40 10c-5-2-11-2-16 2v26c5-4 11-4 16-2z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg></span><h3>Livros autorais</h3><p>Obras de uma autora ou autor, de tese e dissertação adaptadas a ensaios e manuais.</p></article>
+      <article class="linha"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="10" cy="35" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="38" cy="35" r="6" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M20 17l-7 13M28 17l7 13M16 35h16" stroke="currentColor" stroke-width="2.6" fill="none"/></svg></span><h3>Coletâneas</h3><p>Livros organizados, reunindo capítulos de grupos de pesquisa e eventos.</p></article>
+      <article class="linha"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M30 30l11 11M16 21l4 4 8-8" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Avaliação por pares</h3><p>Cada original passa por pareceristas antes de seguir para revisão e diagramação.</p></article>
+      <article class="linha"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="21" width="26" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M17 21v-6a7 7 0 0 1 13-3.6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span><h3>Acesso aberto</h3><p>Sempre que possível, o livro fica disponível para leitura e download, sem custo.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="aberto">
+  <div class="wrap">
+    <p class="grande">Conhecimento produzido em universidade pública <em>volta para quem paga por ele</em>: a sociedade.</p>
+    <a class="btn amarelo" href="/versoes/v2-moldura-flutuante/publicacoes">Ler os livros</a>
+  </div>
+</section>
+
+<section class="secao faixa" id="sobre">
+  <div class="wrap duas">
+    <div>
+      <span class="rotulo">Sobre a editora</span>
+      <h2>Um observatório do que se pesquisa no Tocantins</h2>
+      <div class="areas" id="areas" aria-label="Áreas do catálogo"></div>
+    </div>
+    <div class="texto">
+      <p>O Observatório Edições, do núcleo OPAJE/UFT, nasceu da necessidade de dar forma de livro ao que se produz nos grupos de pesquisa da UFT. Publicamos obras autorais e coletâneas, com acesso aberto sempre que possível.</p>
+      <p>Cada obra passa por avaliação de pareceristas, revisão e diagramação. Quando sai, ganha página própria no catálogo, com resumo, ficha técnica e citação nos formatos ABNT, APA e BibTeX.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <span class="rotulo">Como publicar</span>
+    <h2>Do original ao catálogo, em três passos</h2>
+    <div class="tres" style="margin-top:28px">
+      <div class="passo"><b>1</b><h3>Envie o original</h3><p>Escreva conforme o modelo da editora e mande a proposta por e-mail.</p></div>
+      <div class="passo"><b>2</b><h3>Avaliação</h3><p>A obra segue para pareceristas, e você recebe o retorno com os ajustes pedidos.</p></div>
+      <div class="passo"><b>3</b><h3>Publicação</h3><p>Revisão, diagramação, registro e página no catálogo, com citação pronta.</p></div>
+    </div>
+    <p style="margin-top:32px"><a class="btn amarelo" style="color:var(--tinta)" href="/versoes/v2-moldura-flutuante/chamadas">Ver chamadas e normas</a></p>
+  </div>
+</section>
+
+<section class="chamada-final">
+  <div class="wrap">
+    <div><h2>Tem uma pesquisa que merece virar livro?</h2><p>Mande sua proposta. O fluxo é contínuo, e o retorno vem por e-mail.</p></div>
+    <a class="btn" href="/versoes/v2-moldura-flutuante/submissoes#enviar">Enviar meu capítulo</a>
+  </div>
+</section>
+
+<section class="secao escura" id="contato">
+  <div class="wrap duas">
+    <div>
+      <span class="rotulo" style="color:var(--amarelo)">Contato</span>
+      <h2>Fale com a editora</h2>
+      <p>Dúvidas sobre submissão, parcerias ou a compra de exemplares? Escreva, e respondemos por e-mail.</p>
+      <p id="c-dados"></p>
+    </div>
+    <form data-form="contato" novalidate>
+      <div class="campo"><label for="c-nome">Seu nome</label><input id="c-nome" name="nome" required autocomplete="name"></div>
+      <div class="campo"><label for="c-email">Seu e-mail</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="campo"><label for="c-msg">Mensagem</label><textarea id="c-msg" name="mensagem" required></textarea></div>
+      <button class="btn amarelo" type="submit">Escrever por e-mail</button>
+      <p class="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+<script src="/versoes/v2-moldura-flutuante/js/form.js"></script>
+<script src="/versoes/v2-moldura-flutuante/js/reveal.js"></script>
+<script>
+Obs.pronto.then(function (s) {
+  document.getElementById('c-dados').innerHTML = '<a href="mailto:' + s.email + '">' + s.email + '</a><br>' + s.telefone + '<br>' + Obs.esc(s.endereco);
+});
+Obs.livros().then(function (livros) {
+  var dest = livros.filter(function (l) { return l.destaque; });
+  if (!dest.length) dest = livros;
+  dest = dest.slice(0, 4);
+  document.getElementById('destaques').innerHTML = dest.length ? dest.map(Obs.cartaoHtml).join('') : '<p class="vazio">Em breve, as primeiras publicações.</p>';
+
+  var areas = [], palavras = [];
+  livros.forEach(function (l) {
+    if (l.area && areas.indexOf(l.area) < 0) areas.push(l.area);
+    (l.palavras_chave || []).forEach(function (k) { if (palavras.indexOf(k) < 0) palavras.push(k); });
+  });
+  document.getElementById('areas').innerHTML = areas.map(function (a) { return '<a href="/versoes/v2-moldura-flutuante/publicacoes?area=' + encodeURIComponent(a) + '">' + Obs.esc(a) + '</a>'; }).join('');
+
+  var fita = ['Pesquisa', 'Educação', 'Tocantins', 'Acesso aberto', 'Cerrado', 'Universidade pública', 'Coletâneas', 'Ciência'].concat(areas, palavras).filter(function (x, i, a) { return a.indexOf(x) === i; }).slice(0, 18);
+  var linha = fita.map(function (x) { return '<span>' + Obs.esc(x) + '</span>'; }).join('');
+  document.getElementById('fita').innerHTML = linha + linha;
+
+  var est = document.getElementById('estante');
+  var recentes = livros.map(function (l, i) { return { l: l, i: i }; })
+    .sort(function (a, b) { return Obs.comparar(a.l, b.l, -1) || a.i - b.i; })
+    .map(function (x) { return x.l; });
+  var comCapa = recentes.filter(function (l) { return l.capa; });
+  var top5 = (comCapa.length ? comCapa : recentes).slice(0, 5);
+  // o mais novo fica no centro; os seguintes se abrem para os lados
+  var pos = [3, 1, 0, 2, 4].filter(function (k) { return k < top5.length; });
+  var ordem = top5.length === 5 ? [top5[3], top5[1], top5[0], top5[2], top5[4]] : top5;
+  var rot = { 1: [0], 2: [-4, 4], 3: [-7, 0, 7], 4: [-9, -3, 3, 9], 5: [-10, -5, 0, 5, 10] }[ordem.length] || [0];
+  est.innerHTML = ordem.map(function (l, i) {
+    var dist = Math.abs(i - (ordem.length - 1) / 2);
+    return '<a class="leque-item" href="/versoes/v2-moldura-flutuante/livro?id=' + encodeURIComponent(l.id) + '" style="--r:' + rot[i] + 'deg;--z:' + (10 - Math.round(dist * 2)) + ';--n:' + i + '" aria-label="' + Obs.esc(l.titulo) + '">' + Obs.capaHtml(l, livros.indexOf(l)) + '</a>';
+  }).join('');
+}).catch(function () {
+  document.getElementById('destaques').innerHTML = '<p class="vazio">Não foi possível carregar o catálogo agora. Tente novamente em instantes.</p>';
+});
+</script>
+</main>
+<footer id="rodape"></footer>
+<noscript><p style="padding:16px;text-align:center">Este site precisa de JavaScript para listar os livros. Contato: opajeuft@gmail.com</p></noscript>
+<script>
+Obs.chamadas().then(function (c) {
+  c = c.filter(function (x) { return String(x.situacao || '').toLowerCase() === 'aberta'; }).slice(0, 3);
+  if (!c.length) return;
+  document.getElementById('home-chamadas').innerHTML = c.map(Obs.cartaoChamadaHtml).join('');
+  document.getElementById('chamadas-abertas').hidden = false;
+}).catch(function () {});
+</script>
+</body>
+</html>
